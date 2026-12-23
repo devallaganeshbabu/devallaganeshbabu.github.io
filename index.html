@@ -276,6 +276,13 @@ h2.big .outline{color:transparent;-webkit-text-stroke:2px rgba(255,246,244,.85)}
 .tech span{font-family:var(--mono);font-size:12px;padding:6px 12px;border-radius:999px;
   background:rgba(255,255,255,.04);border:1px solid var(--line);transition:all .18s}
 .tech span:hover{border-color:var(--red);color:var(--red);transform:translateY(-2px)}
+.p-link{align-self:flex-start;display:inline-flex;align-items:center;gap:9px;min-height:48px;
+  padding:11px 22px;margin-bottom:24px;border-radius:999px;text-decoration:none;
+  font-weight:800;font-size:14.5px;color:#ffffff;
+  background:linear-gradient(120deg,#ff2e42,#c4001d);box-shadow:0 12px 32px rgba(255,46,66,.35);
+  transition:background .18s,transform .18s}
+.p-link:hover{background:linear-gradient(120deg,#ff5c6e,#e01130);transform:translateY(-2px)}
+.p-link svg{width:17px;height:17px;flex:none}
 
 /* experience */
 .xp{border-top:1px solid var(--line)}
@@ -642,7 +649,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px;color:var(--muted);f
     <div class="sec-head reveal">
       <span class="sec-index">( 02 ) — Selected work</span>
       <h2 class="big">Projects<span class="stop">.</span></h2>
-      <p class="sec-sub">Production work from my year at ZENK, my MSc thesis on blockchain-secured IoT communication, and an academic research project in machine learning.</p>
+      <p class="sec-sub">Production work from my year at ZENK, my MSc thesis on blockchain-secured IoT communication, an academic research project in machine learning, and personal full-stack projects built with Docker, Kubernetes and CI/CD.</p>
     </div>
 
     <article class="project tilt reveal">
@@ -753,6 +760,120 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px;color:var(--muted);f
           <li><span><strong>Output</strong> — recognised Amharic text converted to English</span></li>
         </ul>
         <div class="tech"><span>Python</span><span>CNNs</span><span>LeNet-5</span><span>ResNet-152</span><span>Machine Learning</span></div>
+      </div>
+    </article>
+
+    <article class="project flip tilt reveal">
+      <div class="p-visual" aria-hidden="true">
+        <span class="p-num">04</span>
+        <svg class="p-art" viewBox="0 0 420 320" fill="none">
+          <rect x="36" y="30" width="348" height="260" rx="18" fill="#260d13" stroke="rgba(255,158,148,.35)" stroke-width="1.5"/>
+          <rect x="36" y="30" width="348" height="42" rx="18" fill="#3d1420"/>
+          <circle cx="62" cy="51" r="6" fill="#ff7847"/><circle cx="84" cy="51" r="6" fill="#ff2e42"/><circle cx="106" cy="51" r="6" fill="rgba(255,246,244,.35)"/>
+          <rect x="252" y="42" width="104" height="18" rx="9" fill="rgba(255,46,66,.18)" stroke="rgba(255,46,66,.5)"/>
+          <g>
+            <rect x="58" y="94" width="96" height="112" rx="12" fill="rgba(255,255,255,.04)" stroke="rgba(255,158,148,.25)"/>
+            <rect x="58" y="94" width="96" height="52" rx="12" fill="rgba(255,46,66,.18)"/>
+            <path d="M92 132 l14 -18 14 18 Z" fill="#ff2e42"/>
+            <rect x="72" y="160" width="62" height="9" rx="4.5" fill="rgba(255,246,244,.55)"/>
+            <rect x="72" y="180" width="38" height="12" rx="6" fill="#ff7847"/>
+          </g>
+          <g>
+            <rect x="166" y="94" width="96" height="112" rx="12" fill="rgba(255,255,255,.04)" stroke="rgba(255,158,148,.25)"/>
+            <rect x="166" y="94" width="96" height="52" rx="12" fill="rgba(255,120,71,.16)"/>
+            <circle cx="214" cy="120" r="17" fill="none" stroke="#ff7847" stroke-width="4"/>
+            <path d="M214 110 v10 l8 6" stroke="#ff7847" stroke-width="4" stroke-linecap="round"/>
+            <rect x="180" y="160" width="62" height="9" rx="4.5" fill="rgba(255,246,244,.55)"/>
+            <rect x="180" y="180" width="38" height="12" rx="6" fill="#ff2e42"/>
+          </g>
+          <g>
+            <rect x="274" y="94" width="88" height="112" rx="12" fill="rgba(255,255,255,.04)" stroke="rgba(255,158,148,.25)"/>
+            <rect x="274" y="94" width="88" height="52" rx="12" fill="rgba(255,46,66,.14)"/>
+            <path d="M300 132 l18 -16 18 16 v10 h-36 Z" fill="#ff2e42"/>
+            <rect x="288" y="160" width="56" height="9" rx="4.5" fill="rgba(255,246,244,.55)"/>
+            <rect x="288" y="180" width="36" height="12" rx="6" fill="#ff7847"/>
+          </g>
+          <path d="M74 240 h26 l10 22 h52" stroke="#ff7847" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="116" cy="274" r="6" fill="#ff7847"/><circle cx="152" cy="274" r="6" fill="#ff7847"/>
+          <rect x="196" y="232" width="166" height="34" rx="17" fill="rgba(255,46,66,.16)" stroke="#ff2e42"/>
+          <text x="279" y="254" text-anchor="middle" fill="#ff5c6e" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" letter-spacing="2">CHECKOUT →</text>
+        </svg>
+      </div>
+      <div class="p-body">
+        <span class="p-tag ember">Personal Project · Full-Stack</span>
+        <h3>E-Commerce Order Platform</h3>
+        <p class="p-meta">Personal project · Next.js · Docker · Kubernetes</p>
+        <p>A complete online shop built end to end — customers browse a product catalog, fill a cart and place orders, while admins manage products and orders from a dashboard. The whole platform is containerised and delivered through an automated CI/CD pipeline.</p>
+        <ul>
+          <li><span><strong>Storefront</strong> — product catalog, shopping cart and order placement</span></li>
+          <li><span><strong>Admin dashboard</strong> — manage products and orders in one place</span></li>
+          <li><span><strong>Authentication</strong> — login with role-based access control (RBAC) for customers and admins</span></li>
+          <li><span><strong>Data layer</strong> — PostgreSQL database accessed through Prisma ORM</span></li>
+          <li><span><strong>DevOps</strong> — Docker containers, Kubernetes deployment and GitHub Actions CI/CD</span></li>
+        </ul>
+        <a class="p-link" href="https://github.com/devallaganeshbabu/ecommerce-order-platform" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          View on GitHub
+        </a>
+        <div class="tech"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>Docker</span><span>Kubernetes</span><span>GitHub Actions CI/CD</span></div>
+      </div>
+    </article>
+
+    <article class="project tilt reveal">
+      <div class="p-visual" aria-hidden="true">
+        <span class="p-num">05</span>
+        <svg class="p-art" viewBox="0 0 420 320" fill="none">
+          <rect x="36" y="30" width="348" height="260" rx="18" fill="#260d13" stroke="rgba(255,158,148,.35)" stroke-width="1.5"/>
+          <rect x="36" y="30" width="348" height="42" rx="18" fill="#3d1420"/>
+          <circle cx="62" cy="51" r="6" fill="#ff7847"/><circle cx="84" cy="51" r="6" fill="#ff2e42"/><circle cx="106" cy="51" r="6" fill="rgba(255,246,244,.35)"/>
+          <rect x="262" y="42" width="94" height="18" rx="9" fill="rgba(255,120,71,.16)" stroke="rgba(255,120,71,.5)"/>
+          <g>
+            <rect x="56" y="92" width="96" height="178" rx="12" fill="rgba(255,255,255,.03)" stroke="rgba(255,158,148,.22)"/>
+            <rect x="68" y="106" width="52" height="10" rx="5" fill="#ff2e42"/>
+            <rect x="68" y="130" width="72" height="44" rx="9" fill="rgba(255,46,66,.12)" stroke="rgba(255,46,66,.4)"/>
+            <rect x="79" y="143" width="44" height="8" rx="4" fill="rgba(255,246,244,.6)"/>
+            <rect x="79" y="158" width="30" height="7" rx="3.5" fill="rgba(255,246,244,.35)"/>
+            <rect x="68" y="186" width="72" height="44" rx="9" fill="rgba(255,255,255,.04)" stroke="rgba(255,158,148,.25)"/>
+            <rect x="79" y="199" width="44" height="8" rx="4" fill="rgba(255,246,244,.6)"/>
+            <rect x="79" y="214" width="30" height="7" rx="3.5" fill="rgba(255,246,244,.35)"/>
+          </g>
+          <g>
+            <rect x="162" y="92" width="96" height="178" rx="12" fill="rgba(255,255,255,.03)" stroke="rgba(255,158,148,.22)"/>
+            <rect x="174" y="106" width="52" height="10" rx="5" fill="#ff7847"/>
+            <rect x="174" y="130" width="72" height="44" rx="9" fill="rgba(255,120,71,.12)" stroke="rgba(255,120,71,.45)"/>
+            <rect x="185" y="143" width="44" height="8" rx="4" fill="rgba(255,246,244,.6)"/>
+            <rect x="185" y="158" width="30" height="7" rx="3.5" fill="rgba(255,246,244,.35)"/>
+            <rect x="174" y="186" width="72" height="44" rx="9" fill="rgba(255,255,255,.04)" stroke="rgba(255,158,148,.25)"/>
+            <rect x="185" y="199" width="44" height="8" rx="4" fill="rgba(255,246,244,.6)"/>
+            <rect x="185" y="214" width="30" height="7" rx="3.5" fill="rgba(255,246,244,.35)"/>
+          </g>
+          <g>
+            <rect x="268" y="92" width="96" height="178" rx="12" fill="rgba(255,255,255,.03)" stroke="rgba(255,158,148,.22)"/>
+            <rect x="280" y="106" width="52" height="10" rx="5" fill="#ff2e42"/>
+            <rect x="280" y="130" width="72" height="44" rx="9" fill="rgba(255,46,66,.12)" stroke="rgba(255,46,66,.4)"/>
+            <path d="m292 152 8 8 15 -16" stroke="#ff7847" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="280" y="186" width="72" height="44" rx="9" fill="rgba(255,255,255,.04)" stroke="rgba(255,158,148,.25)"/>
+            <rect x="291" y="199" width="44" height="8" rx="4" fill="rgba(255,246,244,.6)"/>
+            <rect x="291" y="214" width="30" height="7" rx="3.5" fill="rgba(255,246,244,.35)"/>
+          </g>
+        </svg>
+      </div>
+      <div class="p-body">
+        <span class="p-tag">Personal Project · Full-Stack</span>
+        <h3>Job Tracker Pro</h3>
+        <p class="p-meta">Personal project · Node.js · Docker · Kubernetes</p>
+        <p>A job-application tracker that keeps every application organised from first apply to offer. Built as a secure API-first application and shipped with containers and an automated pipeline, the same way a production service would be.</p>
+        <ul>
+          <li><span><strong>Application tracking</strong> — organise job applications and follow each one through its stages</span></li>
+          <li><span><strong>Back end</strong> — Node.js and Express API</span></li>
+          <li><span><strong>Authentication</strong> — JWT-based login with role-based access control (RBAC)</span></li>
+          <li><span><strong>DevOps</strong> — Docker containers, Kubernetes deployment and CI/CD pipeline</span></li>
+        </ul>
+        <a class="p-link" href="https://github.com/devallaganeshbabu/job-tracker-pro" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          View on GitHub
+        </a>
+        <div class="tech"><span>Node.js</span><span>Express</span><span>JWT</span><span>RBAC</span><span>Docker</span><span>Kubernetes</span><span>CI/CD</span></div>
       </div>
     </article>
   </div>
